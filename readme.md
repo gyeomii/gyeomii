@@ -3,9 +3,10 @@
 </div>
 
 <div align="center">
+  <a href="https://gyeomii.tistory.com"><img src="https://img.shields.io/badge/Tistory-FA520F?style=for-the-badge&logo=tistory&logoColor=white" alt="Tistory"/></a>
   <a href="https://velog.io/@gyeomii"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white" alt="Velog"/></a>
   <a href="https://www.instagram.com/gyeomii_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://gyeomii.notion.site/a16e0b17813c429dac8faeeeaaf24383"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/></a>
+  <a href="https://app.notion.com/p/gyeomii/422a5c24b44380e896a7dddfb8af20f6"><img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/></a>
   <a href="mailto:kimsg7388@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
 </div>
 
