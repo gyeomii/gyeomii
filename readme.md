@@ -14,7 +14,7 @@
 
 | 노선 | 역 | 소개 |
 |---|---|---|
-| Desktop | CodeMetro | 준비 중 |
+| Desktop | [CodeMetro](https://github.com/gyeomii/CodeMetro-Releases) | Claude Code 세션과 GitHub 이슈, PR을 지하철 노선도로 보는 관제판 |
 | Desktop | [BlogAutoMate](https://github.com/gyeomii/blog-auto-mate-releases) | 블로그 글 자동 게시 Windows 앱 |
 | Desktop · Mobile | [Rodem POS](https://github.com/gyeomii/RodemPoS-Releases) | Android, Windows용 POS |
 | Web | [Saegim](https://github.com/gyeomii/saegim.life) | 삶을 새기다 |
