@@ -18,8 +18,10 @@ const LINE_Y = [160, 200, 240];
 // 역: 프로젝트. transfer는 두 노선에 걸친 환승역 (y부터 아래로 8px)
 const STATIONS = [
   { name: "CodeMetro", x: 210, y: 160, color: "#5B8DEF", label: "above" },
-  { name: "BlogAutoMate", x: 390, y: 160, color: "#5B8DEF", label: "above" },
-  { name: "Saegim", x: 300, y: 200, color: "#2CC4B5", label: "below" },
+  { name: "BlogAutoMate", x: 370, y: 160, color: "#5B8DEF", label: "above" },
+  { name: "Booffice", x: 510, y: 160, color: "#5B8DEF", label: "above" },
+  { name: "Saegim", x: 290, y: 200, color: "#2CC4B5", label: "below" },
+  { name: "career", x: 420, y: 200, color: "#2CC4B5", label: "below" },
   { name: "Rodem POS", x: 650, y: 160, transfer: true, label: "above" },
 ];
 
@@ -62,7 +64,7 @@ const train = (color, pathId, dur, begin) => `
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
 <title id="t">Gyeomii: Desktop · Web · Mobile</title>
-<desc id="d">밤하늘 위의 프로젝트 노선도. Desktop 노선에 CodeMetro, BlogAutoMate, Rodem POS. Web 노선에 Saegim. Mobile 노선에 Rodem POS.</desc>
+<desc id="d">밤하늘 위의 프로젝트 노선도. Desktop 노선에 CodeMetro, BlogAutoMate, Booffice, Rodem POS. Web 노선에 Saegim, career. Mobile 노선에 Rodem POS.</desc>
 <defs>
   <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0A0F28"/><stop offset=".55" stop-color="#1A1442"/><stop offset="1" stop-color="#2B1A4F"/>
